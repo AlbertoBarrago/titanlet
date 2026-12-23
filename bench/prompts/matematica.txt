@@ -1,0 +1,1 @@
+Quanti sono gli interi da 1 a 1000 divisibili per 3 o per 5 ma non per 15? Mostra il ragionamento passo per passo e verifica il risultato con un secondo metodo.

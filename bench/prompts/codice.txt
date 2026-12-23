@@ -1,0 +1,1 @@
+Scrivi in Python una classe LRUCache con metodi get e put in tempo O(1), senza usare OrderedDict. Aggiungi i type hint, gestisci la capacità non valida e spiega in breve le scelte fatte.
